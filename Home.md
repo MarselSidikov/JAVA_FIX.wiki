@@ -1,1 +1,1 @@
-Welcome to the JAVA_FIX wiki!
+# [#1. Инфраструктура Java, сборка и запуск](https://github.com/MarselSidikov/JAVA_FIX/wiki/%231.-%D0%98%D0%BD%D1%84%D1%80%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-Java,-%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA)
